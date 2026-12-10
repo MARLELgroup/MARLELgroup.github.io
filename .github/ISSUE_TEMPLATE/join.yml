@@ -1,0 +1,86 @@
+
+name: Join the MARLEL community
+description: Introduce yourself and express your interest in the Mathematics of Reinforcement Learning and ExperimentaL sciences community.
+title: "[Community] "
+labels:
+  - community
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your interest in MARLEL.
+
+        MARLEL is an international research network focused on the mathematical foundations of reinforcement learning, bandits, sequential decision-making, and adaptive experimentation, and on connections with the experimental sciences.
+
+        Please share a few details so that we can get in touch and identify possible scientific interactions. **Do not include confidential or sensitive personal information.**
+
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: Your name as you would like it to appear in the community.
+      placeholder: First name and family name
+    validations:
+      required: true
+
+  - type: input
+    id: email
+    attributes:
+      label: Email address
+      description: An address at which the MARLEL organizers can contact you. It will be visible to people with access to this public issue.
+      placeholder: name@institution.edu
+    validations:
+      required: true
+
+  - type: input
+    id: affiliation
+    attributes:
+      label: Institution and affiliation
+      description: University, research institute, company, or other affiliation; include your team or department if relevant.
+      placeholder: University / institute / team
+    validations:
+      required: true
+
+  - type: dropdown
+    id: profile
+    attributes:
+      label: Your profile
+      description: Select the descriptions that best match your current role.
+      multiple: true
+      options:
+        - PhD student
+        - Postdoctoral researcher
+        - Faculty member / permanent researcher
+        - Research engineer
+        - Practitioner / industry researcher
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: research_interests
+    attributes:
+      label: Research interests
+      description: Tell us briefly about your research interests and the mathematical or methodological topics you would like to discuss.
+      placeholder: Bandits, reinforcement learning theory, sequential statistics, adaptive experimentation, ...
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: What brings you to MARLEL?
+      description: What would you like to get from, or contribute to, the community? For example, scientific exchanges, collaborations, seminars, reading groups, or workshops.
+      render: markdown
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: contact_consent
+    attributes:
+      label: Contact
+      options:
+        - label: I agree to be contacted by the MARLEL organizers about community activities using the email address provided above.
+          required: true
